@@ -18,7 +18,7 @@ A simple calculator application built with Java. This project demonstrates basic
 
 #### Option 1: Download Executable Files
 
-1. Go to the [Releases](https://github.com/FST-projects/Calculator/releases) page.
+1. Go to the [Releases](https://github.com/FST-projects/jcalculator/releases/tag/v1.0.0) page.
 2. Download the latest `Calculator.jar` or `Calculator.exe` file.
 3. Run the application:
    - For `.jar`:  
