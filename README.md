@@ -9,6 +9,7 @@ A desktop calculator built with Java Swing. It shows the calculation above the r
 ![FlatLaf](https://img.shields.io/badge/FlatLaf-3E7CB1)
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?logo=junit5&logoColor=white)
 ![NetBeans](https://img.shields.io/badge/Apache_NetBeans-1B6AC6?logo=apachenetbeanside&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
 ## What it does
 
