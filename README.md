@@ -1,51 +1,37 @@
 # Calculator
 
-A simple calculator application built with Java. This project demonstrates basic arithmetic operations with a graphical user interface.
+A desktop calculator built with Java Swing. It shows the calculation above the result and works like the Windows standard calculator: operators are applied from left to right.
 
-## Features
+![Calculator](docs/screenshot.png)
 
-- Addition, subtraction, multiplication, division
-- User-friendly GUI
-- Built with Java SE
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Swing](https://img.shields.io/badge/Swing-5382A1)
+![FlatLaf](https://img.shields.io/badge/FlatLaf-3E7CB1)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?logo=junit5&logoColor=white)
+![NetBeans](https://img.shields.io/badge/Apache_NetBeans-1B6AC6?logo=apachenetbeanside&logoColor=white)
 
-## Getting Started
+## What it does
 
-### Prerequisites
+- Add, subtract, multiply and divide
+- Percent, square, square root, 1/x and plus or minus
+- CE clears the number you are typing, C clears everything, backspace removes one digit
+- Results are exact decimals, so 0.1 + 0.2 shows 0.3
+- Dividing by zero or taking the square root of a negative number shows a message
 
-- Java Runtime Environment (JRE) 8 or higher
+## Run it
 
-### Running the Application
+Download `Calculator-with-libs.zip` from [Releases](https://github.com/Dushmantha-Amarasinghe/jcalculator/releases), unzip it and run:
 
-#### Option 1: Download Executable Files
+```
+java -jar Calculator.jar
+```
 
-1. Go to the [Releases](https://github.com/FST-projects/jcalculator/releases/tag/v1.0.0) page.
-2. Download the latest `Calculator.jar` or `Calculator.exe` file.
-3. Run the application:
-   - For `.jar`:  
-     ```
-     java -jar Calculator.jar
-     ```
-   - For `.exe`:  
-     Double-click the file to launch.
+It needs Java 17 or newer.
 
-#### Option 2: Build from Source
+## Build it
 
-1. Clone the repository:
-   ```
-   git clone https://github.com/FST-projects/Calculator.git
-   ```
-2. Open the project in NetBeans or your preferred IDE.
-3. Build and run the project.
-
-## Contributing
-
-Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
+Clone the repository, open it in NetBeans and run. The maths is in `src/Calculator.java`, the window is in `src/Main.java` and the tests are in `test/CalculatorTest.java`.
 
 ## License
 
-This project is licensed under the MIT License.
-
-## Credits
-
-- Built using Java SE
-- UI library: [FlatLaf](https://www.formdev.com/flatlaf/) (if used)
+MIT, see [LICENSE](LICENSE).
